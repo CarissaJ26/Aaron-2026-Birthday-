@@ -170,7 +170,38 @@ button{
     text-align:center;
     margin-bottom:20px;
 }
+.cover-card {
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(59, 36, 87, 0.2);
+}
 
+.birthday-party {
+    font-size: 2rem;
+    margin: 16px 0;
+    animation: birthday-bounce 1.5s ease-in-out infinite;
+}
+
+@keyframes birthday-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+.cover-card .open-card-button {
+    background: #3b2457;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.cover-card .open-card-button:hover {
+    background: #58347d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .birthday-party {
+        animation: none;
+    }
+}
 </style>
 
 </head>
@@ -185,7 +216,8 @@ button{
 
         <h1>🎂 Happiest birthday, Aaron! 🎂</h1>
 
-        <h3>Click To Open</h3>
+      <div class="birthday-party" aria-hidden="true">🎈 🎉 🥳 🎉 🎈</div>
+<button type="button" class="open-card-button">🎁 Open Aaron’s Card</button>
 
     </div>
 
